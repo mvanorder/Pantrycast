@@ -68,12 +68,12 @@
     "react-native-worklets": "0.10.1"
   },
   "devDependencies": {
-    "@testing-library/react-native": "^14.1.0",
+    "@testing-library/react-native": "^14.1.1",
     "@types/jest": "30.0.0",
     "@types/react": "~19.2.2",
     "eslint": "^9.39.5",
     "eslint-config-expo": "~57.0.2",
-    "eslint-import-resolver-typescript": "^4.4.5",
+    "eslint-import-resolver-typescript": "^4.4.6",
     "jest": "~30.5.2",
     "jest-expo": "57.0.4",
     "typescript": "~6.0.3"
